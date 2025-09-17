@@ -1,0 +1,39 @@
+body {
+    background-color: #dddddd;
+    font-family: Helvetica;
+}
+
+#header-text {
+    font-size: x-large;
+    text-align: center;
+    color: #777777;
+}
+
+table {
+    border-spacing: 50px 0;
+    margin: auto
+}
+
+table img {
+    width: 250px;
+    height: 200px;
+    border-radius: 15px
+}
+
+.product-link {
+    text-decoration: none;
+    font-size: smaller;
+    color: #4082ba
+}
+
+/* Hover effect for product link */
+.product-link:hover {
+    color: #ff6600;
+    text-decoration: underline;
+}
+
+.product-price {
+    font-size: smaller;
+    font-weight: bold;
+    color: #e75d56;
+}
